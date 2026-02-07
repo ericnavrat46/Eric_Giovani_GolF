@@ -48,13 +48,54 @@
     </div>
     
     <div class="max-w-7xl mx-auto text-center relative z-10">
-        <!-- Profile Image -->
+        <!-- Profile Image dengan ilustrasi SVG -->
         <div class="mb-8 relative inline-block">
-            <div class="w-40 h-40 bg-gradient-to-br from-blue-600 via-blue-500 to-blue-400 rounded-full mx-auto flex items-center justify-center text-white text-5xl font-bold shadow-2xl ring-8 ring-white ring-offset-4 ring-offset-blue-50">
-                EGN
-            </div>
-            <div class="absolute -bottom-2 -right-2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-blue-100">
-                <span class="text-2xl">👋</span>
+            <div class="w-48 h-48 mx-auto relative">
+                <!-- SVG Avatar Illustration -->
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                    <!-- Background Circle -->
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- Main Circle -->
+                    <circle cx="100" cy="100" r="90" fill="url(#grad1)" />
+                    
+                    <!-- Face -->
+                    <circle cx="100" cy="95" r="60" fill="#fff" opacity="0.95"/>
+                    
+                    <!-- Eyes -->
+                    <circle cx="85" cy="85" r="5" fill="#3b82f6"/>
+                    <circle cx="115" cy="85" r="5" fill="#3b82f6"/>
+                    
+                    <!-- Smile -->
+                    <path d="M 75 105 Q 100 120 125 105" stroke="#3b82f6" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    
+                    <!-- Laptop Icon -->
+                    <rect x="60" y="140" width="80" height="50" rx="3" fill="url(#grad2)"/>
+                    <rect x="65" y="145" width="70" height="35" rx="2" fill="#fff"/>
+                    <rect x="70" y="182" width="60" height="4" rx="2" fill="url(#grad2)"/>
+                    
+                    <!-- Code symbols on laptop -->
+                    <text x="80" y="167" font-family="monospace" font-size="14" fill="#3b82f6" font-weight="bold">&lt;/&gt;</text>
+                </svg>
+                
+                <!-- Status Badge -->
+                <div class="absolute -bottom-2 -right-2 bg-white rounded-full p-2 shadow-xl border-4 border-blue-100 animate-bounce">
+                    <div class="w-8 h-8 bg-gradient-to-br from-green-400 to-green-500 rounded-full flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                    </div>
+                </div>
             </div>
         </div>
         
@@ -133,12 +174,26 @@
         </div>
         
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Project 1 -->
+            <!-- Project 1 - E-Commerce -->
             <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 border border-blue-100 hover:-translate-y-2">
-                <div class="relative h-56 bg-gradient-to-br from-blue-500 to-blue-600 overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center">
-                        <span class="text-white text-7xl group-hover:scale-125 transition-transform duration-500">🚀</span>
-                    </div>
+                <div class="relative h-56 bg-gradient-to-br from-blue-500 to-blue-600 overflow-hidden p-8">
+                    <svg viewBox="0 0 200 150" class="w-full h-full">
+                        <!-- Browser Window -->
+                        <rect x="10" y="20" width="180" height="120" rx="8" fill="white" opacity="0.95"/>
+                        <rect x="10" y="20" width="180" height="20" rx="8" fill="#e0e7ff"/>
+                        <circle cx="25" cy="30" r="3" fill="#ef4444"/>
+                        <circle cx="35" cy="30" r="3" fill="#fbbf24"/>
+                        <circle cx="45" cy="30" r="3" fill="#10b981"/>
+                        
+                        <!-- Shopping Cart Icon -->
+                        <path d="M 60 60 L 70 60 L 75 90 L 125 90 L 130 70 L 75 70" stroke="#3b82f6" stroke-width="3" fill="none" stroke-linejoin="round"/>
+                        <circle cx="85" cy="100" r="4" fill="#3b82f6"/>
+                        <circle cx="115" cy="100" r="4" fill="#3b82f6"/>
+                        
+                        <!-- Product Cards -->
+                        <rect x="140" y="55" width="25" height="30" rx="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+                        <rect x="140" y="90" width="25" height="30" rx="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+                    </svg>
                     <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
                 </div>
                 <div class="p-6">
@@ -158,12 +213,31 @@
                 </div>
             </div>
 
-            <!-- Project 2 -->
+            <!-- Project 2 - Task Management -->
             <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 border border-blue-100 hover:-translate-y-2">
-                <div class="relative h-56 bg-gradient-to-br from-blue-400 to-blue-500 overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center">
-                        <span class="text-white text-7xl group-hover:scale-125 transition-transform duration-500">📱</span>
-                    </div>
+                <div class="relative h-56 bg-gradient-to-br from-blue-400 to-blue-500 overflow-hidden p-8">
+                    <svg viewBox="0 0 200 150" class="w-full h-full">
+                        <!-- Mobile Device -->
+                        <rect x="60" y="10" width="80" height="130" rx="10" fill="white" opacity="0.95"/>
+                        <rect x="65" y="20" width="70" height="100" rx="5" fill="#f0f9ff"/>
+                        
+                        <!-- Task List -->
+                        <rect x="75" y="30" width="50" height="8" rx="4" fill="#3b82f6"/>
+                        <circle cx="130" cy="34" r="3" fill="#10b981"/>
+                        
+                        <rect x="75" y="45" width="40" height="8" rx="4" fill="#3b82f6"/>
+                        <circle cx="120" cy="49" r="3" fill="#10b981"/>
+                        
+                        <rect x="75" y="60" width="45" height="8" rx="4" fill="#93c5fd"/>
+                        <circle cx="125" cy="64" r="3" fill="#e5e7eb"/>
+                        
+                        <rect x="75" y="75" width="35" height="8" rx="4" fill="#93c5fd"/>
+                        <circle cx="115" cy="79" r="3" fill="#e5e7eb"/>
+                        
+                        <!-- Notification Bell -->
+                        <circle cx="120" cy="110" r="12" fill="#3b82f6"/>
+                        <text x="116" y="116" font-size="12" fill="white">🔔</text>
+                    </svg>
                     <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
                 </div>
                 <div class="p-6">
@@ -183,12 +257,32 @@
                 </div>
             </div>
 
-            <!-- Project 3 -->
+            <!-- Project 3 - Portfolio CMS -->
             <div class="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 border border-blue-100 hover:-translate-y-2">
-                <div class="relative h-56 bg-gradient-to-br from-blue-300 to-blue-400 overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center">
-                        <span class="text-white text-7xl group-hover:scale-125 transition-transform duration-500">🎨</span>
-                    </div>
+                <div class="relative h-56 bg-gradient-to-br from-blue-300 to-blue-400 overflow-hidden p-8">
+                    <svg viewBox="0 0 200 150" class="w-full h-full">
+                        <!-- Desktop Screen -->
+                        <rect x="30" y="15" width="140" height="95" rx="8" fill="white" opacity="0.95"/>
+                        <rect x="35" y="22" width="130" height="80" rx="5" fill="#f0f9ff"/>
+                        
+                        <!-- Design Elements -->
+                        <rect x="45" y="32" width="40" height="25" rx="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+                        <rect x="90" y="32" width="40" height="25" rx="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+                        <rect x="135" y="32" width="20" height="25" rx="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+                        
+                        <!-- Text Lines -->
+                        <line x1="45" y1="65" x2="100" y2="65" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="45" y1="73" x2="120" y2="73" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="45" y1="81" x2="90" y2="81" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+                        
+                        <!-- Drag Icon -->
+                        <circle cx="155" cy="75" r="8" fill="#3b82f6"/>
+                        <path d="M 152 72 L 152 78 M 155 69 L 155 81 M 158 72 L 158 78" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        
+                        <!-- Stand -->
+                        <rect x="85" y="110" width="30" height="5" rx="2" fill="#e0e7ff"/>
+                        <rect x="60" y="115" width="80" height="3" rx="1" fill="#e0e7ff"/>
+                    </svg>
                     <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
                 </div>
                 <div class="p-6">
@@ -223,33 +317,70 @@
         </div>
         
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- UI/UX Design -->
             <div class="group text-center p-8 bg-gradient-to-br from-blue-50 to-white rounded-2xl hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-300 border border-blue-100 hover:-translate-y-2">
-                <div class="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform shadow-lg">
-                    <span class="text-4xl">🎨</span>
+                <div class="w-20 h-20 mx-auto mb-5 group-hover:scale-110 transition-transform">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <defs>
+                            <linearGradient id="gradDesign" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#3b82f6"/>
+                                <stop offset="100%" style="stop-color:#60a5fa"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="45" fill="url(#gradDesign)"/>
+                        <rect x="25" y="30" width="50" height="40" rx="3" fill="white" opacity="0.9"/>
+                        <circle cx="35" cy="40" r="3" fill="#3b82f6"/>
+                        <line x1="42" y1="40" x2="65" y2="40" stroke="#3b82f6" stroke-width="2"/>
+                        <circle cx="35" cy="50" r="3" fill="#3b82f6"/>
+                        <line x1="42" y1="50" x2="60" y2="50" stroke="#3b82f6" stroke-width="2"/>
+                        <circle cx="35" cy="60" r="3" fill="#3b82f6"/>
+                        <line x1="42" y1="60" x2="55" y2="60" stroke="#3b82f6" stroke-width="2"/>
+                    </svg>
                 </div>
                 <h4 class="font-bold text-gray-900 text-xl mb-3">UI/UX Design</h4>
                 <p class="text-gray-600">Figma, Adobe XD, Tailwind CSS</p>
             </div>
             
+            <!-- Frontend -->
             <div class="group text-center p-8 bg-gradient-to-br from-blue-50 to-white rounded-2xl hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-300 border border-blue-100 hover:-translate-y-2">
-                <div class="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform shadow-lg">
-                    <span class="text-4xl">💻</span>
+                <div class="w-20 h-20 mx-auto mb-5 group-hover:scale-110 transition-transform">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <circle cx="50" cy="50" r="45" fill="url(#gradDesign)"/>
+                        <text x="50" y="65" font-family="monospace" font-size="40" fill="white" text-anchor="middle" font-weight="bold">&lt;/&gt;</text>
+                    </svg>
                 </div>
                 <h4 class="font-bold text-gray-900 text-xl mb-3">Frontend</h4>
                 <p class="text-gray-600">HTML, CSS, JavaScript, Vue.js, Alpine.js</p>
             </div>
             
+            <!-- Backend -->
             <div class="group text-center p-8 bg-gradient-to-br from-blue-50 to-white rounded-2xl hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-300 border border-blue-100 hover:-translate-y-2">
-                <div class="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform shadow-lg">
-                    <span class="text-4xl">⚙️</span>
+                <div class="w-20 h-20 mx-auto mb-5 group-hover:scale-110 transition-transform">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <circle cx="50" cy="50" r="45" fill="url(#gradDesign)"/>
+                        <rect x="30" y="25" width="40" height="50" rx="5" fill="white" opacity="0.9"/>
+                        <line x1="35" y1="35" x2="65" y2="35" stroke="#3b82f6" stroke-width="2"/>
+                        <line x1="35" y1="45" x2="65" y2="45" stroke="#3b82f6" stroke-width="2"/>
+                        <line x1="35" y1="55" x2="65" y2="55" stroke="#3b82f6" stroke-width="2"/>
+                        <line x1="35" y1="65" x2="55" y2="65" stroke="#3b82f6" stroke-width="2"/>
+                    </svg>
                 </div>
                 <h4 class="font-bold text-gray-900 text-xl mb-3">Backend</h4>
                 <p class="text-gray-600">Laravel 12, PHP, MySQL, PostgreSQL</p>
             </div>
             
+            <!-- DevOps -->
             <div class="group text-center p-8 bg-gradient-to-br from-blue-50 to-white rounded-2xl hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-300 border border-blue-100 hover:-translate-y-2">
-                <div class="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-400 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform shadow-lg">
-                    <span class="text-4xl">🚀</span>
+                <div class="w-20 h-20 mx-auto mb-5 group-hover:scale-110 transition-transform">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <circle cx="50" cy="50" r="45" fill="url(#gradDesign)"/>
+                        <path d="M 30 50 L 45 35 L 55 45 L 70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="30" cy="50" r="5" fill="white"/>
+                        <circle cx="45" cy="35" r="5" fill="white"/>
+                        <circle cx="55" cy="45" r="5" fill="white"/>
+                        <circle cx="70" cy="30" r="5" fill="white"/>
+                        <path d="M 25 70 L 75 70" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
                 </div>
                 <h4 class="font-bold text-gray-900 text-xl mb-3">DevOps</h4>
                 <p class="text-gray-600">Git, Docker, CI/CD, AWS</p>
