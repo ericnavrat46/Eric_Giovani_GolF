@@ -505,4 +505,4 @@
         observer.observe(section);
     });
 </script>
-@endsection
+@endsectionp
